@@ -23,3 +23,10 @@ Most disagreements between individuals who are collaborating over any activity a
 
 1. Once a Context is created , it has to be reinforced by the participation of Collaborators
 2. Context without Quality cannot exist or will cease to exist.
+3. If your Context is correct, then everything will eventually work out.
+4. If your Context is wrong , then nothing will work out.
+5. Setting the right Context clears the air among collaborators
+6. Setting the right Context ensures longevity of creative exercises.
+7. Context is what needs to be figured out, before you start any content creation exercise for it.
+8. Context lasts for a lifetime (basically forever)
+9. Context categorizes uniqueness in an organization / individual
