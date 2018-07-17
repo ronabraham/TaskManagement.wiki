@@ -7,7 +7,7 @@ Creativity in the digital world is not just about making good stuff, but about g
 It is extremely crucial to be creative to survive in a world where technology is rendering the work of human beings obsolete. Being creative in life is part and parcel of our human existence. Without creativity , all human effort would slowly but surely come to a standstill, as we run out of meaning in life , when monotony takes over. 
 
 ### Environment 'Creates' Creativity. 
-Creation is impractical and impossible too, without an environment in which creativity can be created , maintained and sustained. Hence the study of the environment in which creativity is fostered is crucial to understanding how to be a creative person.
+Creativity is inconsequential, impractical and impossible, without a prerequisite environment in which creative acts can be performed , created artifacts be maintained and , and creative thinking be sustained. Hence the study of the environment in which creativity is fostered is crucial to understanding how to be a creative person.
 
 <i>Some important info about Context</i>
 
