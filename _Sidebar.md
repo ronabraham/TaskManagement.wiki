@@ -1,7 +1,7 @@
 * [Digital Creativity](https://github.com/ronabraham/TaskManagement/wiki/Digital-Creativity)
     * [Creative Environment](https://github.com/ronabraham/TaskManagement/wiki/Context-Studies)
          * [The Inherited Environment](https://github.com/ronabraham/TaskManagement/wiki/The-Parental-Context)
-         * [Appeasement Tendency](*)
+         * [Appeasement Tendency](https://github.com/ronabraham/TaskManagement/wiki/Appeasement-Complex)
          * [Cool Complex](https://github.com/ronabraham/TaskManagement/wiki/Cool-Complex)
     * [Applications of Context](#)
          * [Startup Planner](https://github.com/ronabraham/TaskManagement/wiki/Startup-Planner)
