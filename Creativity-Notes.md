@@ -1,5 +1,3 @@
-Welcome to the TaskManagement wiki!
-
 ### Creativity in the Digital Sphere
 <hr>
  
