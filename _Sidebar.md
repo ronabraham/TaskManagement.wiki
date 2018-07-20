@@ -6,4 +6,5 @@
     * [Context Based Apps](#)
          * [Startup Planner](https://github.com/ronabraham/TaskManagement/wiki/Startup-Planner)
          * [Ward Tracker](#)
-         * [Book Maker](#)          
+         * [Book Maker](#)  
+         * [Chess Explorer](*)        
