@@ -10,7 +10,8 @@ Many a times creativity dies on us, when our brains just stop working in the dir
 ### Environment 'Creates' Creativity. 
 Creativity is inconsequential, impractical and impossible, without a prerequisite environment in which creative acts can be performed , created artifacts be maintained and , creative thinking be sustained. Hence the study of the environment in which creativity is fostered is crucial to understanding how to be a creative person.
 
-
+Entrepreneur's and creative individuals in india , often dont have ready environments to build their dreams. But without an adequate environment , it is not possible to construct anything viable, and that is where the study of Context Setting is so crucial. Context Setting is a hack , a pseudo science you never will hear of in any college or management institute, but it remains an important part of an entrepreneur's arsenal.
+At best Context Setting is taught as a part of theory on Communication & Story Telling.
 
 
 <i>Some important info about Context</i>
