@@ -1,0 +1,2 @@
+An appeasement complex is an offshoot of the inherited context , which began with wanting to please our parents to get their appreciation and ends with acting in ways that gets the appreciation of people in society, where the reward might be a more prominent role in society. 
+Especially in many unstable corporate environments , where monetary reward is based on winning the superiors favour , such an appeasement mentality is rife, and creates an environment where creativity suffers. 
