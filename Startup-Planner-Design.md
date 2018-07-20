@@ -22,12 +22,9 @@ activities at the startup organization, the promoters and directors have a birds
 of all the activities going on at a startup, and assess its growth over a period of time.
 
 A Typical Planning exercise can look something like this:
-https://www.dropbox.com/s/bbqhhfeg81pzxzi/Screenshot%202018-07-20%2013.57.56.png?dl=0
-  ![](https://www.dropbox.com/s/bwwgukubxi8tap6/Screenshot%202018-07-20%2013.58.08.png?dl=0) 
-   This hierarchical layout can be applied to tracking large tasks which have sub tasks too.
-   
-https://www.dropbox.com/s/bwwgukubxi8tap6/Screenshot%202018-07-20%2013.58.08.png?dl=0
-   
+https://www.dropbox.com/s/bbqhhfeg81pzxzi/Screenshot%202018-07-20%2013.57.56.png?dl=1
+This hierarchical layout can be applied to tracking large tasks which have sub tasks too.
+      
    Features
    ---------
    
