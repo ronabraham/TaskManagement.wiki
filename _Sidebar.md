@@ -3,7 +3,7 @@
     * [Context and Environment](*)
          * [The Parent Context](https://github.com/ronabraham/TaskManagement/wiki/The-Parental-Context)
     * [Applications of Context](#)
-         * [Managing Hierarchical Data sets](#)
+         * [Hierarchical Data sets](#)
             * [Area / Ward Tracker](#)
             * [Book Maker](#)          
             * [Startup Planner](https://github.com/ronabraham/TaskManagement/wiki/Startup-Planner)
