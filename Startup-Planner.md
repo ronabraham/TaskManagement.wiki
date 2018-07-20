@@ -22,16 +22,17 @@ activities at the startup organization, the promoters and directors have a birds
 of all the activities going on at a startup, and assess its growth over a period of time.
 
 A Typical Planning exercise can look something like this:
-![planning view 1](http://res.cloudinary.com/dpmnlgeqx/image/upload/v1532075950/Screenshot_2018-07-20_13.58.08_ww6zp4.png)
+![planning view 1](https://res.cloudinary.com/dpmnlgeqx/image/upload/v1532075950/Screenshot_2018-07-20_13.57.56_hjlkqs.png)
 This hierarchical layout can be applied to tracking large tasks which have sub tasks too.
-      
+ 
+![planning view 2](http://res.cloudinary.com/dpmnlgeqx/image/upload/v1532075950/Screenshot_2018-07-20_13.58.08_ww6zp4.png)     
    Features
    ---------
    
-   1. Collabsible Folders : Each Folder should be made collabsible, so that only the necessary Activities are in view, 
-   and the activities and items that are not being viewed do not interefere with the user experience.
+   1. Collapsible Folders : Each Folder should be made collapsible, so that only the necessary Activities are in view, 
+   and the activities and items that are not being viewed do not interfere with the user experience.
    2. Collaborators of Folders, Items etc
-   3. Embeddable Content inside items (images , charts, attachments)
+   3. Embedded Content inside items (images , charts, attachments)
    4. Add Project Code and other useful Metadata
    5. Additional requirement of Folder under Task.
   
