@@ -1,9 +1,7 @@
 Task Manager & Planning Tool for Startups
 
-Tagline - The Worlds first Startup Planner
-
 Typically in any organization, multiple projects and project ideas keep bouncing around . 
-While there are excellent project plannng tools like Microsoft Project, Project Libre, Rational Plan , 
+While there are excellent project planning tools like Microsoft Project, Project Libre, Rational Plan , 
 and great task managers like Todoist to manage tasks within projects. However, there are not many such tools 
 available to manage projects in ideation stage whose compulsions, timelines and activities cannot be structured into 
 existing planning design templates provided by standardized planning software. 
@@ -24,44 +22,11 @@ activities at the startup organization, the promoters and directors have a birds
 of all the activities going on at a startup, and assess its growth over a period of time.
 
 A Typical Planning exercise can look something like this:
-
-Project Idea 1/ Startup Idea 1(Folder)
-   |
-   |_____ Activity Type 1 (Folder) w/ Collaborator A 
-   |       |
-   |       |________________Activity Item 1 (Node)
-   |       |
-   |       |________________Activity Item 2 (Node)
-   |                        |
-   |                        |______Activity Type 3 (Folder)
-   |       
-   |______Activity Type 2
-   |        |
-   |        |________________Activity Item 1 w/ Collaborator B
-   |        |
-   |        |________________Activity Item 2
-   |
-
-   
+https://www.dropbox.com/s/bbqhhfeg81pzxzi/Screenshot%202018-07-20%2013.57.56.png?dl=0
+  ![](https://www.dropbox.com/s/bwwgukubxi8tap6/Screenshot%202018-07-20%2013.58.08.png?dl=0) 
    This hierarchical layout can be applied to tracking large tasks which have sub tasks too.
    
-   Project Idea 2/ Startup Idea 2(Folder)
-   |
-   |_____ Main Task 1 (Node) w/ Collaborator A 
-   |       |
-   |       |________________SubTask 1 (Node)
-   |       |
-   |       |________________SubTask 2 (Node)
-   |                        |
-   |                        |______Sub-SubTask 1 (Folder)
-   |       
-   |______Main Task 2
-   |        |
-   |        |________________SubTask 3 w/ Collaborator B
-   |        |
-   |        |________________SubTask 4
-   |
-
+https://www.dropbox.com/s/bwwgukubxi8tap6/Screenshot%202018-07-20%2013.58.08.png?dl=0
    
    Features
    ---------
