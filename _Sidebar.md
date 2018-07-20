@@ -1,4 +1,3 @@
-* [Home](https://github.com/ronabraham/TaskManagement/wiki)
 * [Digital Creativity](https://github.com/ronabraham/TaskManagement/wiki/Context-Setting-&-Creativity)
     * [Context and Environment](#)
          * [The Parent Context](https://github.com/ronabraham/TaskManagement/wiki/The-Parental-Context)
