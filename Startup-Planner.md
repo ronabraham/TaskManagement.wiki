@@ -23,6 +23,7 @@ of all the activities going on at a startup, and assess its growth over a period
 
 A Typical Planning exercise can look something like this:
 ![planning view 1](https://res.cloudinary.com/dpmnlgeqx/image/upload/v1532075950/Screenshot_2018-07-20_13.57.56_hjlkqs.png)
+
 This hierarchical layout can be applied to tracking large tasks which have sub tasks too.
  
 ![planning view 2](http://res.cloudinary.com/dpmnlgeqx/image/upload/v1532075950/Screenshot_2018-07-20_13.58.08_ww6zp4.png)     
