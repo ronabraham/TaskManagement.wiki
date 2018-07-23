@@ -1,10 +1,10 @@
-Task Manager & Planning Tool for Startups
+### Task Manager & Planning Tool for Startups
 
 Typically in any organization, multiple projects and project ideas keep bouncing around . 
 While there are excellent project planning tools like Microsoft Project, Project Libre, Rational Plan , 
-and great task managers like Todoist to manage tasks within projects. However, there are not many such tools 
+and great task managers like Todoist to manage tasks within projects, there are no adequate tools 
 available to manage projects in ideation stage whose compulsions, timelines and activities cannot be structured into 
-existing planning design templates provided by standardized planning methodologies. 
+existing planning design templates provided by standard planning methodologies. 
 
 Project Planning at fledgling organizations is crucial because founders want complete control over what is going on at 
 their startup, and a good planning software helps to keep a birds eye view of what is going on at the startup, and how
