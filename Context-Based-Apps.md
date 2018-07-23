@@ -16,6 +16,6 @@ In a book with many chapters, and each chapter being written a separate context,
 4. Collaborative Book Writing
 5. User Manual and Technical Documentation creation
 
-A book management tool to help write a book with Chapters and Sections of Chapters creating Contexts and sub contexts is yet another application of Context Management software.
+A book management tool to help write a book with Chapters and Sections of Chapters creating Contexts (_Chapters_) and sub contexts (_Sections within Chapters_) holding the actual chapter content is yet another application of Context Management software.
 
 <u>  </u>
