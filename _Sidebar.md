@@ -3,6 +3,8 @@
          * [The Inherited Environment](https://github.com/ronabraham/TaskManagement/wiki/The-Inherited-Environment)
          * [Appeasement Tendency](https://github.com/ronabraham/TaskManagement/wiki/Appeasement-Complex)
          * [Cool Complex](https://github.com/ronabraham/TaskManagement/wiki/Cool-Complex)
+    * Artistic Creativity
+    * Engineering Creativity
     * [Context Based Apps](#)
          * [Startup Planner](https://github.com/ronabraham/TaskManagement/wiki/Startup-Planner)
          * [Ward Tracker](#)
