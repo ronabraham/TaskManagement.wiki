@@ -1,7 +1,8 @@
 ### The Study of the Creative Environment
 
 Many a times creativity dies on us, when our brains just stop working in the direction we were headed.This can cause us to shelve projects that are half done, thereby suffering losses in terms of the human cost of time spent and energy expended in that direction for no avail. The key to prevent this from happening is understanding the role that the environment plays in keeping our brains going in the right direction . A change in environment that happens through a change of our circumstance (financial, personal or professional) can very well hamper the creative exercise.
-Environment 'Creates' Creativity.
+
+### Environment 'Creates' Creativity.
 
 Creativity is inconsequential, impractical and impossible, without a prerequisite environment in which creative acts can be performed , created artifacts be maintained and , creative thinking be sustained. Hence the study of the environment in which creativity is fostered is crucial to understanding how to be a creative person.
 
