@@ -8,6 +8,7 @@
          * [Character Design](https://github.com/ronabraham/TaskManagement/wiki/Character-Design)
     * Engineering Creativity
          * Ideation 
+         * Industry Narratives
          * Innovation
          * Purpose
     * [Context Based Apps](https://github.com/ronabraham/TaskManagement/wiki/Context-Based-Apps)
