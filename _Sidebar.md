@@ -1,5 +1,5 @@
 * [Digital Creativity](https://github.com/ronabraham/TaskManagement/wiki/Digital-Creativity)
-    * [Creative Environment](https://github.com/ronabraham/TaskManagement/wiki/Context-Studies)
+    * [Creative Environment](https://github.com/ronabraham/TaskManagement/wiki/Study-of-the-Creative-Environment)
          * [The Inherited Environment](https://github.com/ronabraham/TaskManagement/wiki/The-Inherited-Environment)
          * [Appeasement Tendency](https://github.com/ronabraham/TaskManagement/wiki/Appeasement-Complex)
          * [Cool Complex](https://github.com/ronabraham/TaskManagement/wiki/Cool-Complex)
