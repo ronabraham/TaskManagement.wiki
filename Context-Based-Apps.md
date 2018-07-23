@@ -12,7 +12,9 @@ Book Writing in todays digital world is increasingly becoming an online affair f
 1. The ability to connect with reviewers and publishers 
 2. The ability to work on the book anywhere
 3. The change of medium of consumption from (offline)paper to online
-In a book with many chapters, and each chapter being written a separate context, authors work on many chapters at the same time , especially in technical areas like engineering and the various sciences.
+In a book with many chapters, and each chapter being written a separate context, authors work on many chapters at the same time , especially in non-fiction genre.
+4. Collaborative Book Writing
+5. User Manual and Technical Documentation creation
 
 A book management tool to help write a book with Chapters and Sections of Chapters creating Contexts and sub contexts is yet another application of Context Management software.
 
