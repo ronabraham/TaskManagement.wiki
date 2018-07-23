@@ -8,5 +8,12 @@ Using a Context Tracking mechanism for each move which results in a resultant mo
 The task manager can have wider application in areas like Project Planning ,and where large data sets are involved, because the hierarchical structure of activities and nodes enables project planners to track their plan with a better perspective than using spreadsheet software with freeze panes and multiple sheets.
 
 <u> Book Publishing Software</u>
+Book Writing in todays digital world is increasingly becoming an online affair for many reasons, some of them being
+1. The ability to connect with reviewers and publishers 
+2. The ability to work on the book anywhere
+3. The change of medium of consumption from (offline)paper to online
+In a book with many chapters, and each chapter being written a separate context, authors work on many chapters at the same time , especially in technical areas like engineering and the various sciences.
+
+A book management tool to help write a book with Chapters and Sections of Chapters creating Contexts and sub contexts is yet another application of Context Management software.
 
 <u>  </u>
