@@ -1,8 +1,8 @@
 Context based tools and applications that capture context are particularly relevant in problem domains where hierarchical data sets are involved.
 
 <u>Games of Choice</u>
-Games like Chess where the complexion of the game can change quickly based on the choice of move (blunder , weak , strong, billiant, attacking , defensive, waiting move, development move) extremely large hierarchical data sets are generated from the permutations of a single game.  
+Games like Chess where the complexion of the game can change quickly based on the choice of move (blunder , weak , strong, brilliant, attacking , defensive, waiting move, development move) extremely large hierarchical data sets are generated from the permutations of a single game.  
 Using a Context Tracking mechanism for each move which results in a resultant move , we can convert a very unwieldy tree structure of moves into a hierarchical data map for analysis and posterity. Without a mechanism to analyze this data set , it becomes impossible to retain in memory the intelligent possibilities after the standard chess opening moves. Hence Context tracking can play a significant role in middle game theory & analysis.
 
-<u> City Ward Tracker </>
+<u> City Ward Tracker <u/>
 The task manager can have wider application in areas like Project Planning ,and where large data sets are involved, because the hierarchical structure of activities and nodes enables project planners to track their plan with a better perspective than using spreadSheet software with freeze panes and multiple sheets.
