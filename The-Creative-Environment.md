@@ -10,14 +10,12 @@ Creativity is inconsequential, impractical and impossible, without a prerequisit
 
 Whenever we do something or say something important , it is always in the backdrop of a certain context.Understanding what is the context is crucial for effective participation in any creative act. Why we do things at all , and more importantly why we do things in a certain way is all because of context. Most disagreements between individuals who are collaborating over any activity are because they are operating from two different context.
 
-1.     Once a Context is created , it has to be reinforced 
-by the participation of Collaborators
-1.     Context without Quality cannot exist or will cease to exist.
-1.     If your Context is correct, then everything will eventually work out.
-1.     If your Context is wrong , then nothing will work out.
-1.     Setting the right Context clears the air among collaborators
-1.     Setting the right Context ensures longevity of creative exercises.
-1.     Context is what needs to be figured out, before you 
-start any content creation exercise for it.
-1.     Context lasts for a lifetime (basically forever)
-1.     Context categorizes uniqueness in an organization / individual
+*      Once a Context is created , it has to be reinforced by the participation of Collaborators
+*      Context without Quality cannot exist or will cease to exist.
+*      If your Context is correct, then everything will eventually work out.
+*      If your Context is wrong , then nothing will work out.
+*      Setting the right Context clears the air among collaborators
+*      Setting the right Context ensures longevity of creative exercises.
+*      Context is what needs to be figured out, before you start any content creation exercise for it.
+*      Context lasts for a lifetime (basically forever)
+*      Context categorizes uniqueness in an organization / individual
