@@ -6,7 +6,7 @@ and great task managers like Todoist to manage tasks within projects, there is a
 existing planning design templates provided by standard planning methodologies. 
 
 Project Planning at fledgling organizations is crucial because founders want complete control over what is going on at 
-their startup, and a good planning software helps to keep a birds eye view of what is going on at the startup, and how
+their startup, and a good planning tool helps to keep a birds eye view of what is going on at the startup, and how
 it is progressing towards its goals on a daily basis.
 
 A Project Idea is different from an actual Project and is more of a 'Project in the Pipeline'.
