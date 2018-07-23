@@ -2,8 +2,7 @@
 
 Typically in any organization, multiple projects and project ideas keep bouncing around . 
 While there are excellent project planning tools like Microsoft Project, Project Libre, Rational Plan , 
-and great task managers like Todoist to manage tasks within projects, there are no adequate tools 
-available to manage projects in ideation stage whose compulsions, timelines and activities cannot be structured into 
+and great task managers like Todoist to manage tasks within projects, there is a need for tools to manage projects in ideation stage whose compulsions, timelines and activities cannot be structured into 
 existing planning design templates provided by standard planning methodologies. 
 
 Project Planning at fledgling organizations is crucial because founders want complete control over what is going on at 
