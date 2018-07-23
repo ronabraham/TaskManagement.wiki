@@ -7,6 +7,9 @@
     * Artistic Creativity
          * [Character Design](https://github.com/ronabraham/TaskManagement/wiki/Character-Design)
     * Engineering Creativity
+         * Ideation 
+         * Innovation
+         * Purpose
     * [Context Based Apps](https://github.com/ronabraham/TaskManagement/wiki/Context-Based-Apps)
          * [Startup Planner](https://github.com/ronabraham/TaskManagement/wiki/Startup-Planner)
          * [Ward Tracker](#)
