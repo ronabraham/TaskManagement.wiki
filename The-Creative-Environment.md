@@ -11,7 +11,7 @@ Before one goes on to achieve 'anything' creative, one must understand the creat
 
 
 
-### Some important info about Context
+### Environment 'Births' Context
 
 _Context is the written, and therefore the explicit understanding of the environment in which the creative professional is operating._
 
