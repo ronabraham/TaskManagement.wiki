@@ -10,4 +10,4 @@
          * [Startup Planner](https://github.com/ronabraham/TaskManagement/wiki/Startup-Planner)
          * [Ward Tracker](#)
          * [Book Publishing](#)  
-         * [Chess Analysis](https://github.com/ronabraham/TaskManagement/wiki/Chess-Analysis)        
+         * [Chess Analysis](#)
