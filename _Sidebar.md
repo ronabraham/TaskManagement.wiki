@@ -5,7 +5,7 @@
          * [Appeasement Tendency](https://github.com/ronabraham/TaskManagement/wiki/Appeasement-Complex)
          * [Cool Complex](https://github.com/ronabraham/TaskManagement/wiki/Cool-Complex)
     * Artistic Creativity
-         * Character Design (https://github.com/ronabraham/TaskManagement/wiki/Character-Design)
+         * [Character Design](https://github.com/ronabraham/TaskManagement/wiki/Character-Design)
     * Engineering Creativity
     * [Context Based Apps](https://github.com/ronabraham/TaskManagement/wiki/Context-Based-Apps)
          * [Startup Planner](https://github.com/ronabraham/TaskManagement/wiki/Startup-Planner)
