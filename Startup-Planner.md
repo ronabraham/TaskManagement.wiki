@@ -35,6 +35,7 @@ This hierarchical layout can be applied to tracking large tasks which have sub t
    3. Embedded Content inside items (images , charts, attachments)
    4. Add Project Code and other useful Metadata
    5. Additional requirement of Folder under Task.
+   6. Conversation Transcripts between Collaborators - Popups
   
   
   -------------------------------
