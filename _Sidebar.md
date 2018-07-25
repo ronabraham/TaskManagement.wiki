@@ -6,6 +6,7 @@
          * [Cool Complex](https://github.com/ronabraham/TaskManagement/wiki/Cool-Complex)
     * Artistic Creativity
          * [Character Design](https://github.com/ronabraham/TaskManagement/wiki/Character-Design)
+         * [Concept Art]
     * Engineering Creativity
          * Ideation 
          * Industry Narratives
