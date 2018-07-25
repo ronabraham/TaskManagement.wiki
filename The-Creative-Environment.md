@@ -19,6 +19,10 @@ Before one goes on to achieve 'anything' creative, one must understand the creat
 
 Whenever we do something or say something important , it is always in the backdrop of a certain context.Understanding what is the context is crucial for effective participation in any creative act. Why we do things at all , and more importantly why we do things in a certain way is all because of context. Most disagreements between individuals who are collaborating over any activity are because they are operating from two different context.
 
+> > From an entrepreneurial standpoint , Context is the scaffolding that emerges out of an ambitious conversation between two individuals.
+
+### Salient Features of Context 
+
 *      Once a Context is created , it has to be reinforced by the participation of Collaborators
 *      Context without Quality cannot exist or will cease to exist.
 *      If your Context is correct, then everything will eventually work out.
