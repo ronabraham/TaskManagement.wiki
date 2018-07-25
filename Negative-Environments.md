@@ -1,0 +1,1 @@
+Negative environments in the lives of individuals hamper their creativity. These environments impair the character growth of young minds, rendering them with child like immaturity and reactionary tendencies in the face of real world demands that are made of them, including co-existing in a competitive world filled with ambitious people competing for a common prize.
