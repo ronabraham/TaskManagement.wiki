@@ -13,8 +13,9 @@ Before one goes on to achieve 'anything' creative, one must understand the creat
 
 ### Environment 'Births' Context
 
-_Context is the written, and therefore the explicit understanding of the environment in which the creative professional is operating._
+> > Context is the written, and therefore the explicit understanding of the environment in which the creative professional is operating.
 
+> > He who has mastered the ****context**** behind all things digital has mastered the digital universe itself, since all knowledge that exists can be gained and assimilated into human understanding, once we know the context under which it belongs
 
 Whenever we do something or say something important , it is always in the backdrop of a certain context.Understanding what is the context is crucial for effective participation in any creative act. Why we do things at all , and more importantly why we do things in a certain way is all because of context. Most disagreements between individuals who are collaborating over any activity are because they are operating from two different context.
 
