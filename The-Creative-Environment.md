@@ -21,6 +21,7 @@ Whenever we do something or say something important , it is always in the backdr
 
 > > From an entrepreneurial standpoint , Context is the scaffolding that emerges out of an ambitious conversation between two individuals.
 
+That is the reason Context needs to be documented, for it is this on the basis of this scaffolding upon which all future constructive conversation will take place between current and future collaborators on the project . Altering the scaffolding weakens the constructive tasks being undertaken, and hence changing of context has to be discouraged and undermined, except in the case where the context has to be re-inforced or amended with the agreement of all stakeholders, though that is a rarety and not the norm.
 ### Salient Features of Context 
 
 *      Once a Context is created , it has to be reinforced by the participation of Collaborators
