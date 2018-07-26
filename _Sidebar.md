@@ -12,7 +12,7 @@
          * Industry Narratives
          * Innovation
          * Purpose
-         * Motivation (https://github.com/ronabraham/TaskManagement/wiki/Motivation)
+         * [Motivation](https://github.com/ronabraham/TaskManagement/wiki/Motivation)
     * [Context Based Apps](https://github.com/ronabraham/TaskManagement/wiki/Context-Based-Apps)
          * [Startup Planner](https://github.com/ronabraham/TaskManagement/wiki/Startup-Planner)
          * [Ward Tracker](#)
