@@ -1,6 +1,7 @@
 https://www.youtube.com/watch?v=CMuWNdg8RSc
 
-Chen Yi Chang - Character Designer at mulan, tarzan , batman, atlantis, 
+Chen Yi Chang - Character Designer at mulan, tarzan , batman, atlantis.
+ 
 What it takes to be a Character Designer ?
 
 Animation as a powerful tool for philosophical thinking & social criticism
@@ -16,8 +17,13 @@ Film Making Process
 24:30 When you make a personal film, you will cover all of these process, maybe not in a defined manner.
 Its just that a lot of steps are condensed.
 
-27:45 6 Graphic Elements of Character Design
-Shape, Volume, Line , Size, Color & Tone, Texture
+27:45 The 6 Graphic Elements of Character Design
+ 1. Shape 
+1. Volume
+1. Line
+1. Size
+1. Color & Tone
+1. Texture
 
 28:10 Shape 
 Shape is the most basic visual clue for the human brain how to recognise an object.
